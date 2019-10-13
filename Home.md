@@ -1,4 +1,4 @@
-# Customer App!
+# Customer App using MongoDB
 ### Authors
 ### Name: Rohita Goparaju
 ### Class id: 8
